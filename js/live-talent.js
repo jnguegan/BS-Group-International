@@ -11,7 +11,7 @@
   const CONFIG = {
     api: "https://myoddvhwaapxyxrtkpjm.supabase.co/rest/v1/rpc/public_agency_roster",
     key: "sb_publishable_jfwBpDePWR05v1nyt-xptQ_2e0ahscV",
-    agency: "BS Group Entertainment Sport LLC",   // BRAND XI ID, page slug or exact name of the agency
+    agency: "BXI-N3CB-93C7",   // BRAND XI ID of BS Group Entertainment Sports LLC
     photos: "https://myoddvhwaapxyxrtkpjm.supabase.co/storage/v1/object/public/profile-photos/",
     profile: "https://brandxi.co/p/",
     firstBatch: 12,
