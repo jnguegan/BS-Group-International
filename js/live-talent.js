@@ -14,6 +14,7 @@
     agency: "BXI-N3CB-93C7",   // BRAND XI ID of BS Group Entertainment Sports LLC
     photos: "https://myoddvhwaapxyxrtkpjm.supabase.co/storage/v1/object/public/profile-photos/",
     profile: "https://brandxi.co/p/",
+    home: "https://brandxi.co/",
     firstBatch: 12,
     hub: { name: "Abu Dhabi", lat: 24.45, lng: 54.38 }
   };
@@ -23,7 +24,7 @@
     en: {
       all: "All", gk: "Goalkeepers", def: "Defenders", mid: "Midfielders", fwd: "Forwards",
       showAll: n => `Show all ${n} players`, showLess: "Show fewer players",
-      live: n => `${n} professional players · profiles on BRAND XI`,
+      live: n => `${n} professional players · profiles on `,
       view: "View profile", video: "Watch highlights", none: "No players in this group yet.",
       players: "Players", countries: "Countries", leagues: "Leagues", nations: "Nationalities",
       player: "player", playersLower: "players", hub: "BS Group International", hubSub: "Headquarters · Abu Dhabi",
@@ -32,7 +33,7 @@
     fr: {
       all: "Tous", gk: "Gardiens", def: "Défenseurs", mid: "Milieux", fwd: "Attaquants",
       showAll: n => `Voir les ${n} joueurs`, showLess: "Voir moins de joueurs",
-      live: n => `${n} joueurs professionnels · profils sur BRAND XI`,
+      live: n => `${n} joueurs professionnels · profils sur `,
       view: "Voir le profil", video: "Voir les temps forts", none: "Aucun joueur dans ce groupe pour le moment.",
       players: "Joueurs", countries: "Pays", leagues: "Championnats", nations: "Nationalités",
       player: "joueur", playersLower: "joueurs", hub: "BS Group International", hubSub: "Siège · Abu Dhabi",
@@ -41,7 +42,7 @@
     es: {
       all: "Todos", gk: "Porteros", def: "Defensas", mid: "Centrocampistas", fwd: "Delanteros",
       showAll: n => `Ver los ${n} jugadores`, showLess: "Ver menos jugadores",
-      live: n => `${n} jugadores profesionales · perfiles en BRAND XI`,
+      live: n => `${n} jugadores profesionales · perfiles en `,
       view: "Ver perfil", video: "Ver resumen", none: "Todavía no hay jugadores en este grupo.",
       players: "Jugadores", countries: "Países", leagues: "Ligas", nations: "Nacionalidades",
       player: "jugador", playersLower: "jugadores", hub: "BS Group International", hubSub: "Sede · Abu Dabi",
@@ -187,7 +188,8 @@
       b.textContent = w[b.dataset.group];
       b.classList.toggle("active", b.dataset.group === state.filter);
     });
-    liveNote.textContent = w.live(state.roster.length);
+    liveNote.innerHTML = esc(w.live(state.roster.length)) +
+      `<a class="brandxi-link" href="${CONFIG.home}" target="_blank" rel="noopener">BRAND XI</a>`;
     moreBtn.hidden = list.length <= CONFIG.firstBatch;
     moreBtn.textContent = state.expanded ? w.showLess : w.showAll(list.length);
   }
