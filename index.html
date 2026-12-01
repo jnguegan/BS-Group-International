@@ -12,24 +12,25 @@
     content="BS Group International provides elite football representation, international career management, transfer strategy, contract negotiation and commercial development."
   />
 
-  <meta name="theme-color" content="#050505" />
-experience
-  <link
-    rel="icon"
-    type="image/png"
-    href="assets/branding/bs-group-international-favicon.png"
-  />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/svg+xml" href="assets/branding/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/branding/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/branding/apple-touch-icon.png" />
 
   <style>
     :root {
-      --black: #050505;
-      --black-soft: #0b0b0b;
-      --card: #101010;
-      --gold: #d4af37;
-      --gold-light: #e5c85d;
-      --ivory: #f5f0e6;
-      --grey: #aaa69e;
-      --border: rgba(212, 175, 55, 0.22);
+      --navy: #050B2E;
+      --navy-2: #0A1547;
+      --blue: #0023FF;
+      --blue-mid: #415AFC;
+      --blue-light: #8A99FF;
+      --accent: var(--blue-light);
+      --ink: #0A0F2C;
+      --slate: #5A6282;
+      --mist: #F4F6FD;
+      --ivory: #EEF1FF;
+      --grey: #A9B1D6;
+      --border: rgba(138, 153, 255, 0.28);
       --max: 1280px;
     }
 
@@ -73,11 +74,11 @@ experience
     }
 
     .gold {
-      color: var(--gold);
+      color: var(--accent);
     }
 
     .eyebrow {
-      color: var(--gold);
+      color: var(--accent);
       text-transform: uppercase;
       letter-spacing: 0.24em;
       font-size: 0.74rem;
@@ -136,8 +137,8 @@ experience
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(circle at center, rgba(0,0,0,0.05), rgba(0,0,0,0.75)),
-        linear-gradient(to bottom, rgba(0,0,0,0.15), #000);
+        radial-gradient(circle at center, rgba(3, 8, 32,0.05), rgba(3, 8, 32,0.75)),
+        linear-gradient(to bottom, rgba(3, 8, 32,0.15), #000);
     }
 
     .intro-content {
@@ -151,7 +152,7 @@ experience
     .intro-logo {
       width: min(280px, 65vw);
       margin: 0 auto 2rem;
-      filter: drop-shadow(0 0 30px rgba(212,175,55,0.18));
+      filter: drop-shadow(0 0 30px rgba(65, 90, 252,0.18));
     }
 
     .intro-title {
@@ -220,13 +221,13 @@ experience
   from {
     opacity: 0;
     transform: scale(0.92);
-    filter: drop-shadow(0 0 0 rgba(212,175,55,0));
+    filter: drop-shadow(0 0 0 rgba(65, 90, 252,0));
   }
 
   to {
     opacity: 1;
     transform: scale(1);
-    filter: drop-shadow(0 0 28px rgba(212,175,55,0.32));
+    filter: drop-shadow(0 0 28px rgba(65, 90, 252,0.32));
   }
 }
 
@@ -266,7 +267,7 @@ experience
       left: 0;
       width: 100%;
       transition: 0.3s ease;
-      background: linear-gradient(to bottom, rgba(0,0,0,0.82), transparent);
+      background: linear-gradient(to bottom, rgba(3, 8, 32,0.82), transparent);
     }
 
     header.scrolled {
@@ -302,7 +303,7 @@ experience
     }
 
     .nav-links a:hover {
-      color: var(--gold);
+      color: var(--accent);
     }
 
     .languages {
@@ -323,7 +324,7 @@ experience
 
     .languages button:hover,
     .languages button.active {
-      color: var(--gold);
+      color: var(--accent);
     }
 
     /* ===========================
@@ -353,11 +354,11 @@ experience
       background:
         linear-gradient(
           to right,
-          rgba(0,0,0,0.92) 5%,
-          rgba(0,0,0,0.45) 55%,
-          rgba(0,0,0,0.38)
+          rgba(3, 8, 32,0.92) 5%,
+          rgba(3, 8, 32,0.45) 55%,
+          rgba(3, 8, 32,0.38)
         ),
-        linear-gradient(to top, #050505 0%, transparent 45%);
+        linear-gradient(to top, #050B2E 0%, transparent 45%);
     }
 
     .hero-content {
@@ -375,7 +376,7 @@ experience
     }
 
     .hero h2 {
-      color: var(--gold);
+      color: var(--accent);
       margin-top: 1.2rem;
       font-size: clamp(1.3rem, 3vw, 2.4rem);
       text-transform: uppercase;
@@ -385,7 +386,7 @@ experience
     .hero-description {
       max-width: 690px;
       margin-top: 1.5rem;
-      color: #ccc7be;
+      color: #D5DBF5;
       font-size: 1.05rem;
     }
 
@@ -402,7 +403,7 @@ experience
       align-items: center;
       min-height: 52px;
       padding: 0 1.5rem;
-      border: 1px solid var(--gold);
+      border: 1px solid var(--accent);
       text-transform: uppercase;
       font-size: 0.72rem;
       font-weight: 700;
@@ -411,16 +412,16 @@ experience
     }
 
     .btn-gold {
-      background: var(--gold);
-      color: #080808;
+      background: var(--accent);
+      color: #050B2E;
     }
 
     .btn-gold:hover {
-      background: var(--gold-light);
+      background: var(--blue-mid);
     }
 
     .btn-outline:hover {
-      background: rgba(212,175,55,0.1);
+      background: rgba(65, 90, 252,0.1);
     }
 
     /* ===========================
@@ -492,8 +493,8 @@ experience
       inset: 0;
       background: linear-gradient(
         to top,
-        rgba(0,0,0,0.98) 0%,
-        rgba(0,0,0,0.45) 42%,
+        rgba(3, 8, 32,0.98) 0%,
+        rgba(3, 8, 32,0.45) 42%,
         transparent 72%
       );
     }
@@ -507,7 +508,7 @@ experience
     }
 
     .player-info small {
-      color: var(--gold);
+      color: var(--accent);
       text-transform: uppercase;
       letter-spacing: 0.16em;
       font-size: 0.68rem;
@@ -520,20 +521,20 @@ experience
     }
    
 .player-club {
-  color: #f5f0e6;
+  color: #EEF1FF;
   margin-top: 0.35rem;
   font-size: 0.95rem;
   font-weight: 600;
 }
 
 .player-league {
-  color: #aaa69e;
+  color: #A9B1D6;
   margin-top: 0.18rem;
   font-size: 0.78rem;
 }
 
 .player-international {
-  color: #d4af37;
+  color: #8A99FF;
   margin-top: 0.45rem;
   font-size: 0.72rem;
   text-transform: uppercase;
@@ -571,7 +572,7 @@ experience
 
     .territory strong {
       display: block;
-      color: var(--gold);
+      color: var(--accent);
       font-size: 1.4rem;
     }
 
@@ -591,8 +592,8 @@ experience
   padding: 90px 0 110px;
   overflow: hidden;
   background:
-    radial-gradient(circle at 50% 20%, rgba(201, 168, 76, 0.10), transparent 35%),
-    linear-gradient(180deg, #111722 0%, #0b1018 100%);
+    radial-gradient(circle at 50% 20%, rgba(65, 90, 252, 0.10), transparent 35%),
+    linear-gradient(180deg, #050B2E 0%, #030820 100%);
 }
 
 .global-world-section::before {
@@ -602,7 +603,7 @@ experience
   pointer-events: none;
   background:
     radial-gradient(circle at 15% 25%, rgba(255,255,255,0.025), transparent 20%),
-    radial-gradient(circle at 85% 65%, rgba(201,168,76,0.05), transparent 24%);
+    radial-gradient(circle at 85% 65%, rgba(65, 90, 252,0.05), transparent 24%);
 }
 
 .global-world-section .container {
@@ -642,7 +643,7 @@ experience
   gap: 8px;
   padding: 6px;
   margin: 8px 0 24px;
-  border: 1px solid rgba(201, 168, 76, 0.25);
+  border: 1px solid rgba(65, 90, 252, 0.25);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.025);
   backdrop-filter: blur(10px);
@@ -679,9 +680,9 @@ experience
 }
 
 .globe-mode.active {
-  color: #121212;
-  background: linear-gradient(135deg, #e2c467, #b8922f);
-  box-shadow: 0 8px 24px rgba(201, 168, 76, 0.22);
+  color: #050B2E;
+  background: linear-gradient(135deg, #8A99FF, #0023FF);
+  box-shadow: 0 8px 24px rgba(65, 90, 252, 0.22);
 }
 
 
@@ -698,12 +699,12 @@ experience
   align-items: center;
   justify-content: center;
 
-  border: 1px solid rgba(201, 168, 76, 0.15);
+  border: 1px solid rgba(65, 90, 252, 0.15);
   border-radius: 28px;
   overflow: hidden;
 
   background:
-    radial-gradient(circle at center, rgba(201, 168, 76, 0.07), transparent 70%),
+    radial-gradient(circle at center, rgba(65, 90, 252, 0.07), transparent 70%),
     linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0));
 }
     
@@ -716,8 +717,8 @@ experience
   border-radius: 50%;
   background: radial-gradient(
     circle,
-    rgba(201, 168, 76, 0.11) 0%,
-    rgba(201, 168, 76, 0.04) 40%,
+    rgba(65, 90, 252, 0.11) 0%,
+    rgba(65, 90, 252, 0.04) 40%,
     transparent 70%
   );
   filter: blur(14px);
@@ -755,15 +756,15 @@ experience
 
   padding: 18px 20px;
 
-  border: 1px solid rgba(201, 168, 76, 0.35);
+  border: 1px solid rgba(65, 90, 252, 0.35);
   border-radius: 16px;
 
   background: rgba(11, 16, 24, 0.92);
   backdrop-filter: blur(18px);
 
   box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.45),
-    0 0 30px rgba(201, 168, 76, 0.07);
+    0 20px 50px rgba(3, 8, 32, 0.45),
+    0 0 30px rgba(65, 90, 252, 0.07);
 
   color: #fff;
 }
@@ -777,7 +778,7 @@ experience
   margin-bottom: 4px;
 
   font-size: 1rem;
-  color: #e2c467;
+  color: #8A99FF;
 }
 
 .globe-player-card span {
@@ -796,7 +797,7 @@ experience
   letter-spacing: 0.08em;
   text-transform: uppercase;
 
-  color: #e2c467;
+  color: #8A99FF;
   text-decoration: none;
 }
 
@@ -851,16 +852,16 @@ experience
 
   border: 2px solid rgba(255,255,255,0.85);
 
-  background: #d9b74a;
+  background: #8A99FF;
 
-  color: #111722;
+  color: #050B2E;
 
   font-size: 0.69rem;
   font-weight: 800;
 
   box-shadow:
-    0 0 10px rgba(217,183,74,0.9),
-    0 0 22px rgba(217,183,74,0.45);
+    0 0 10px rgba(65, 90, 252,0.9),
+    0 0 22px rgba(65, 90, 252,0.45);
 
   transition:
     transform 0.2s ease,
@@ -871,8 +872,8 @@ experience
   transform: scale(1.22);
 
   box-shadow:
-    0 0 14px rgba(217,183,74,1),
-    0 0 30px rgba(217,183,74,0.7);
+    0 0 14px rgba(65, 90, 252,1),
+    0 0 30px rgba(65, 90, 252,0.7);
 }
 
 .bs-marker-pulse {
@@ -881,7 +882,7 @@ experience
   width: 42px;
   height: 42px;
 
-  border: 1px solid rgba(217,183,74,0.75);
+  border: 1px solid rgba(65, 90, 252,0.75);
   border-radius: 50%;
 
   animation: bsMarkerPulse 2s infinite;
@@ -918,7 +919,7 @@ experience
 
   font-size: 1.15rem !important;
 
-  color: #d9b74a !important;
+  color: #8A99FF !important;
 }
 
 .globe-card-count {
@@ -979,7 +980,7 @@ experience
 }
 
 .globe-card-close:hover {
-  color: #d9b74a;
+  color: #8A99FF;
 }   
     
 
@@ -1010,7 +1011,7 @@ experience
 
   padding: 24px 20px;
 
-  border: 1px solid rgba(201, 168, 76, 0.17);
+  border: 1px solid rgba(65, 90, 252, 0.17);
   border-radius: 18px;
 
   overflow: hidden;
@@ -1039,7 +1040,7 @@ experience
   height: 100px;
   border-radius: 50%;
 
-  background: rgba(201, 168, 76, 0.08);
+  background: rgba(65, 90, 252, 0.08);
   filter: blur(12px);
 
   transition: transform 0.3s ease;
@@ -1047,18 +1048,18 @@ experience
 
 .presence-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(201, 168, 76, 0.45);
+  border-color: rgba(65, 90, 252, 0.45);
 
   background:
     linear-gradient(
       145deg,
-      rgba(201, 168, 76, 0.08),
+      rgba(65, 90, 252, 0.08),
       rgba(255, 255, 255, 0.015)
     );
 
   box-shadow:
-    0 18px 40px rgba(0, 0, 0, 0.24),
-    0 0 24px rgba(201, 168, 76, 0.05);
+    0 18px 40px rgba(3, 8, 32, 0.24),
+    0 0 24px rgba(65, 90, 252, 0.05);
 }
 
 .presence-card:hover::after {
@@ -1080,16 +1081,16 @@ experience
   width: 46px;
   height: 46px;
 
-  border: 1px solid rgba(201, 168, 76, 0.45);
+  border: 1px solid rgba(65, 90, 252, 0.45);
   border-radius: 12px;
 
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.10em;
 
-  color: #e2c467;
+  color: #8A99FF;
 
-  background: rgba(201, 168, 76, 0.06);
+  background: rgba(65, 90, 252, 0.06);
 }
 
 .presence-card strong {
@@ -1190,10 +1191,10 @@ experience
       background:
         radial-gradient(
           circle at 75% 50%,
-          rgba(212,175,55,0.09),
+          rgba(65, 90, 252,0.09),
           transparent 40%
         ),
-        #080808;
+        #050B2E;
     }
 
     .about-inner {
@@ -1238,7 +1239,7 @@ experience
     }
 
     .contact-details a:hover {
-      color: var(--gold);
+      color: var(--accent);
     }
 
     .socials {
@@ -1362,9 +1363,9 @@ experience
 .player-video-btn {
   margin-top: 14px;
   padding: 10px 16px;
-  border: 1px solid rgba(201, 162, 39, 0.7);
-  background: rgba(0, 0, 0, 0.35);
-  color: #d6b45a;
+  border: 1px solid rgba(65, 90, 252, 0.7);
+  background: rgba(3, 8, 32, 0.35);
+  color: #8A99FF;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -1373,8 +1374,8 @@ experience
 }
 
 .player-video-btn:hover {
-  background: #c9a227;
-  color: #050505;
+  background: #8A99FF;
+  color: #050B2E;
 }
 
 .player-video-modal {
@@ -1394,7 +1395,7 @@ experience
 .player-video-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.92);
+  background: rgba(3, 8, 32, 0.92);
   backdrop-filter: blur(12px);
 }
 
@@ -1406,13 +1407,13 @@ experience
   padding: 24px;
 
   background:
-    radial-gradient(circle at top, rgba(201,162,39,.10), transparent 35%),
-    #080808;
+    radial-gradient(circle at top, rgba(65, 90, 252,.10), transparent 35%),
+    #050B2E;
 
-  border: 1px solid rgba(201,162,39,.35);
+  border: 1px solid rgba(65, 90, 252,.35);
   box-shadow:
-    0 30px 100px rgba(0,0,0,.8),
-    0 0 45px rgba(201,162,39,.08);
+    0 30px 100px rgba(3, 8, 32,.8),
+    0 0 45px rgba(65, 90, 252,.08);
 }
 
 .player-video-heading {
@@ -1421,7 +1422,7 @@ experience
 }
 
 .player-video-heading small {
-  color: #c9a227;
+  color: #8A99FF;
   font-size: 10px;
   letter-spacing: 3px;
   font-weight: 700;
@@ -1462,7 +1463,7 @@ experience
 
   border: 1px solid rgba(255,255,255,.2);
   border-radius: 50%;
-  background: rgba(0,0,0,.65);
+  background: rgba(3, 8, 32,.65);
 
   color: #fff;
   font-size: 25px;
@@ -1471,8 +1472,8 @@ experience
 }
 
 .player-video-close:hover {
-  border-color: #c9a227;
-  color: #c9a227;
+  border-color: #8A99FF;
+  color: #8A99FF;
 }
 
 @media (max-width: 600px) {
@@ -1508,6 +1509,117 @@ experience
 }
     
     
+
+/* =========================================================
+   BRAND THEME — BLUE & WHITE (BS Group International)
+========================================================= */
+
+body { background: var(--navy); }
+
+.btn { border-color: var(--blue); }
+.btn-gold { background: var(--blue); color: #fff; }
+.btn-gold:hover { background: var(--blue-mid); border-color: var(--blue-mid); }
+.btn-outline { border-color: rgba(255,255,255,0.75); color: #fff; }
+.btn-outline:hover { background: #fff; color: var(--blue); }
+
+/* Intro: clean white reveal of the logo */
+#intro { background: #fff; }
+.intro-overlay { display: none; }
+.intro-logo { width: min(560px, 82vw); margin: 0 auto 1.6rem; filter: none; }
+@keyframes introLogoReveal {
+  from { opacity: 0; transform: scale(0.94); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.intro-title { display: none; }
+.intro-tagline { color: var(--ink); letter-spacing: 0.4em; }
+#skipIntro { color: var(--slate); }
+#skipIntro:hover { color: var(--blue); }
+
+/* Header: solid white */
+header,
+header.scrolled {
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(10,15,44,0.08);
+  color: var(--ink);
+}
+header.scrolled { box-shadow: 0 6px 24px rgba(5,11,46,0.08); }
+.nav-logo img { width: 190px; }
+.nav-links a { color: var(--ink); font-weight: 700; }
+.nav-links a:hover { color: var(--blue); }
+.languages button { color: var(--slate); }
+.languages button:hover,
+.languages button.active { color: var(--blue); }
+
+/* Hero */
+.hero { padding-top: 88px; }
+.hero::after {
+  background:
+    linear-gradient(to right, rgba(5,11,46,0.92) 5%, rgba(5,11,46,0.5) 55%, rgba(5,11,46,0.3)),
+    linear-gradient(to top, rgba(5,11,46,0.85) 0%, transparent 45%);
+}
+.hero h1 { color: #fff; }
+
+/* Light sections */
+.talent,
+.contact {
+  --accent: var(--blue);
+  background: #fff;
+  color: var(--ink);
+}
+.about {
+  --accent: var(--blue);
+  background:
+    radial-gradient(circle at 80% 40%, rgba(0,35,255,0.07), transparent 45%),
+    var(--mist);
+  color: var(--ink);
+}
+.talent .section-heading p:last-child { color: var(--slate); }
+.about-text { color: var(--ink); }
+.player-grid { background: #fff; gap: 10px; border: 0; }
+.player-card { color: #fff; --accent: var(--blue-light); }
+.player-card::after {
+  background: linear-gradient(to top, rgba(5,11,46,0.96) 0%, rgba(5,11,46,0.45) 42%, transparent 72%);
+}
+.player-international { color: var(--blue-light); }
+
+.contact h2 { color: var(--ink); }
+.contact-details a { color: var(--ink); font-weight: 600; }
+.contact-details a:hover { color: var(--blue); }
+
+/* Global section: deep navy */
+.global-world-section {
+  background:
+    radial-gradient(circle at 50% 20%, rgba(0,35,255,0.18), transparent 40%),
+    linear-gradient(180deg, var(--navy-2) 0%, var(--navy) 100%);
+}
+.globe-mode.active { color: #fff; background: linear-gradient(135deg, var(--blue-mid), var(--blue)); }
+.bs-marker-core { background: var(--blue); color: #fff; }
+.presence-code { color: var(--blue-light); }
+
+/* Video modal */
+.player-video-btn { border-color: var(--blue-light); color: #fff; background: rgba(0,35,255,0.35); }
+.player-video-btn:hover { background: var(--blue); color: #fff; }
+
+/* Footer */
+footer {
+  background: var(--navy);
+  border-top: 0;
+  color: var(--grey);
+}
+.footer-logo { width: 200px; }
+.footer-company { color: var(--ivory); }
+.footer-links a:hover { color: #fff; }
+
+section[id] { scroll-margin-top: 80px; }
+.player-info small { color: #B8C2FF; }
+
+@media (max-width: 600px) {
+  .nav-logo img { width: 150px; }
+  .hero { padding-top: 74px; }
+  .hero h1 { font-size: clamp(2.3rem, 11.5vw, 3.2rem); }
+}
+
   </style>
 </head>
 
@@ -1519,18 +1631,13 @@ experience
 
 <div id="intro">
 
- <img
-  src="assets/hero/bs-group-hero.jpg"
-  alt=""
-  class="intro-video intro-background"
-/>
 
   <div class="intro-overlay"></div>
 
 <div class="intro-content">
 
   <img
-    src="assets/branding/bs-group-international-logo-gold.png"
+    src="assets/branding/bs-group-international-logo-blue.png"
     alt="BS Group International"
     class="intro-logo intro-reveal-logo"
   />
@@ -1570,7 +1677,7 @@ experience
 
     <a href="#top" class="nav-logo">
       <img
-        src="assets/branding/bs-group-international-logo-gold.png"
+        src="assets/branding/bs-group-international-logo-blue.png"
         alt="BS Group International"
       />
     </a>
@@ -2379,29 +2486,17 @@ experience
        office@bsgroupsports.com
       </a>
 
-      <a
-        href="https://bsgroupinternational.com"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        bsgroupinternational.com
+      <a href="https://bsgroupsports.com">
+        bsgroupsports.com
       </a>
 
+      <!-- Social links: add real profile URLs, then restore
       <div class="socials">
-
-        <a href="#" data-i18n="contact.instagram">
-          Instagram
-        </a>
-
-        <a href="#" data-i18n="contact.tiktok">
-          TikTok
-        </a>
-
-        <a href="#" data-i18n="contact.linkedin">
-          LinkedIn
-        </a>
-
+        <a href="#" data-i18n="contact.instagram">Instagram</a>
+        <a href="#" data-i18n="contact.tiktok">TikTok</a>
+        <a href="#" data-i18n="contact.linkedin">LinkedIn</a>
       </div>
+      -->
 
     </div>
 
@@ -2423,7 +2518,7 @@ experience
     <div>
 
       <img
-        src="assets/branding/bs-group-international-logo-gold.png"
+        src="assets/branding/bs-group-international-logo-white.png"
         alt="BS Group International"
         class="footer-logo"
       />
@@ -2444,35 +2539,19 @@ experience
 
    <div class="footer-links">
 
-  <a href="privacy.html" data-i18n="footer.privacy">
-    Privacy Policy
-  </a>
-
-  <a href="cookies.html" data-i18n="footer.cookies">
-    Cookie Policy
-  </a>
-
   <a href="legal.html" data-i18n="footer.legal">
     Legal Notice & Disclaimer
   </a>
 
-  <a href="terms.html" data-i18n="footer.terms">
-    Terms of Use
-  </a>
-
   <a
-    href="mailto:info@bsgroupinternational.com"
+    href="mailto:office@bsgroupsports.com"
     data-i18n="footer.contact"
   >
     Contact
   </a>
 
-  <a
-    href="https://bsgroupinternational.com"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    bsgroupinternational.com
+  <a href="https://bsgroupsports.com">
+    bsgroupsports.com
   </a>
 
 </div>
@@ -3132,7 +3211,9 @@ const world = Globe()(globeElement)
 
   .bumpImageUrl(
     "https://unpkg.com/three-globe/example/img/earth-topology.png"
-  );
+  )
+
+  .atmosphereColor("#415AFC");
  
 
 

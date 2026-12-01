@@ -13,14 +13,20 @@
     content="Legal Notice and Disclaimer for BS Group International."
   />
 
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/svg+xml" href="assets/branding/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/branding/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/branding/apple-touch-icon.png" />
+
   <style>
     :root {
-      --black: #050505;
-      --charcoal: #101010;
-      --gold: #d4af37;
-      --ivory: #f5f0e6;
-      --grey: #aaa69e;
-      --border: rgba(212, 175, 55, 0.22);
+      --navy: #050B2E;
+      --blue: #0023FF;
+      --blue-light: #8A99FF;
+      --ink: #0A0F2C;
+      --slate: #5A6282;
+      --mist: #F4F6FD;
+      --border: rgba(0, 35, 255, 0.14);
     }
 
     * {
@@ -30,8 +36,8 @@
     }
 
     body {
-      background: var(--black);
-      color: var(--ivory);
+      background: #fff;
+      color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.75;
     }
@@ -43,7 +49,7 @@
 
     .legal-header {
       border-bottom: 1px solid var(--border);
-      background: rgba(5, 5, 5, 0.96);
+      background: #fff;
     }
 
     .legal-nav {
@@ -57,7 +63,7 @@
     }
 
     .legal-logo {
-      width: 150px;
+      width: 190px;
       display: block;
     }
 
@@ -75,7 +81,7 @@
     .languages button {
       border: 0;
       background: none;
-      color: #888;
+      color: var(--slate);
       cursor: pointer;
       padding: 0.35rem 0.25rem;
       font-size: 0.72rem;
@@ -85,11 +91,12 @@
 
     .languages button:hover,
     .languages button.active {
-      color: var(--gold);
+      color: var(--blue);
     }
 
     .back-link {
-      color: var(--gold);
+      white-space: nowrap;
+      color: var(--blue);
       text-transform: uppercase;
       letter-spacing: 0.15em;
       font-size: 0.72rem;
@@ -97,7 +104,7 @@
     }
 
     .back-link:hover {
-      color: var(--ivory);
+      color: var(--ink);
     }
 
     .legal-hero {
@@ -108,7 +115,7 @@
     }
 
     .eyebrow {
-      color: var(--gold);
+      color: var(--blue);
       text-transform: uppercase;
       letter-spacing: 0.22em;
       font-size: 0.72rem;
@@ -124,7 +131,7 @@
     }
 
     .legal-intro {
-      color: var(--grey);
+      color: var(--slate);
       max-width: 760px;
       margin-top: 2rem;
       font-size: 1.05rem;
@@ -138,7 +145,7 @@
 
     .legal-section {
       padding: 2.5rem 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(10, 15, 44, 0.08);
     }
 
     .legal-section:last-child {
@@ -146,14 +153,14 @@
     }
 
     h2 {
-      color: var(--gold);
+      color: var(--blue);
       font-size: 1.35rem;
       margin-bottom: 1.2rem;
       letter-spacing: -0.01em;
     }
 
     p {
-      color: #d0ccc4;
+      color: #3A4166;
       margin-bottom: 1rem;
     }
 
@@ -162,13 +169,13 @@
     }
 
     strong {
-      color: var(--ivory);
+      color: var(--ink);
     }
 
     .company-box {
       margin-top: 1.5rem;
       padding: 1.7rem;
-      background: var(--charcoal);
+      background: var(--mist);
       border: 1px solid var(--border);
       border-radius: 4px;
     }
@@ -178,11 +185,12 @@
     }
 
     .legal-email {
-      color: var(--gold);
+      color: var(--blue);
     }
 
     .legal-footer {
-      border-top: 1px solid var(--border);
+      background: var(--navy);
+      color: #fff;
       padding: 3rem 0;
     }
 
@@ -199,7 +207,7 @@
     .footer-inner p {
       margin: 0;
       font-size: 0.78rem;
-      color: var(--grey);
+      color: #A9B1D6;
     }
 
     .footer-links {
@@ -212,7 +220,7 @@
     }
 
     .footer-links a:hover {
-      color: var(--gold);
+      color: var(--blue-light);
     }
 
     @media (max-width: 700px) {
@@ -221,7 +229,12 @@
       }
 
       .legal-logo {
-        width: 120px;
+        width: 130px;
+      }
+
+      /* logo already links home on small screens */
+      .back-link {
+        display: none;
       }
 
       .nav-right {
@@ -251,7 +264,7 @@
 
       <a href="index.html">
         <img
-          src="assets/branding/bs-group-international-logo-gold.png"
+          src="assets/branding/bs-group-international-logo-blue.png"
           alt="BS Group International"
           class="legal-logo"
         />
@@ -344,7 +357,7 @@
             <strong data-i18n="legal.company.websiteLabel">
               Website:
             </strong>
-            bsgroupinternational.com
+            bsgroupsports.com
           </p>
 
           <p>
@@ -352,10 +365,10 @@
               Email:
             </strong>
             <a
-              href="mailto:info@bsgroupinternational.com"
+              href="mailto:office@bsgroupsports.com"
               class="legal-email"
             >
-              info@bsgroupinternational.com
+              office@bsgroupsports.com
             </a>
           </p>
 
@@ -585,10 +598,10 @@
 
         <p>
           <a
-            href="mailto:info@bsgroupinternational.com"
+            href="mailto:office@bsgroupsports.com"
             class="legal-email"
           >
-            info@bsgroupinternational.com
+            office@bsgroupsports.com
           </a>
         </p>
       </section>
@@ -607,18 +620,6 @@
       </p>
 
       <div class="footer-links">
-
-        <a href="privacy.html" data-i18n="legal.footer.privacy">
-          Privacy
-        </a>
-
-        <a href="cookies.html" data-i18n="legal.footer.cookies">
-          Cookies
-        </a>
-
-        <a href="terms.html" data-i18n="legal.footer.terms">
-          Terms of Use
-        </a>
 
         <a href="index.html" data-i18n="legal.footer.home">
           Home
