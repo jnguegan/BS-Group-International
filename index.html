@@ -1620,6 +1620,105 @@ section[id] { scroll-margin-top: 80px; }
   .hero h1 { font-size: clamp(2.3rem, 11.5vw, 3.2rem); }
 }
 
+
+/* =========================================================
+   LIVE TALENT (BRAND XI) — cards, filters, globe
+========================================================= */
+.roster-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 22px; }
+.roster-toolbar[hidden] { display: none; }
+.roster-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.roster-filters button {
+  border: 1px solid rgba(0,35,255,0.22); background: #fff; color: var(--ink);
+  padding: 9px 16px; border-radius: 999px; cursor: pointer;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.roster-filters button:hover { border-color: var(--blue); color: var(--blue); }
+.roster-filters button.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+.roster-live { color: var(--slate); font-size: 0.82rem; }
+.roster-more { display: flex; margin: 34px auto 0; cursor: pointer; }
+.roster-more[hidden] { display: none; }
+.roster-empty { grid-column: 1 / -1; padding: 40px; text-align: center; color: var(--slate); background: var(--mist); }
+
+.live-card .player-link { position: absolute; inset: 0; z-index: 3; }
+.live-card .player-info { z-index: 4; pointer-events: none; }
+.live-card .player-info button, .live-card .player-info a { pointer-events: auto; }
+.player-initials {
+  width: 100%; height: 100%; padding-bottom: 38%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: clamp(4rem, 9vw, 6.5rem); font-weight: 800; letter-spacing: -0.04em;
+  color: rgba(255,255,255,0.92);
+  background:
+    linear-gradient(90deg, transparent 0 66%, rgba(255,255,255,0.05) 66% 74%, transparent 74% 78%, rgba(255,255,255,0.08) 78% 86%, transparent 86% 90%, rgba(255,255,255,0.11) 90% 98%, transparent 98%),
+    radial-gradient(circle at 30% 20%, #2a46ff 0%, #0b1a7a 55%, #050B2E 100%);
+}
+.player-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+.player-actions .player-video-btn { margin-top: 0; }
+.player-view {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  color: #fff; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s;
+}
+.live-card:hover .player-view { opacity: 1; transform: none; }
+@media (hover: none) { .player-view { opacity: 1; transform: none; } }
+
+/* Globe */
+.globe-stage {
+  min-height: 720px;
+  border: 1px solid rgba(138,153,255,0.16);
+  background:
+    radial-gradient(circle at 50% 50%, rgba(0,35,255,0.16), transparent 62%),
+    linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0));
+}
+.globe-stage::before { display: none; }
+.talent-globe { height: 720px; touch-action: pan-y; user-select: none; }
+.talent-globe canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.globe-tip {
+  position: absolute; z-index: 6; transform: translate(-50%, -125%); pointer-events: none;
+  padding: 8px 12px; border-radius: 10px; white-space: nowrap;
+  background: rgba(255,255,255,0.97); color: var(--ink); font-size: 0.8rem;
+  box-shadow: 0 10px 30px rgba(0,35,255,0.35); display: none;
+}
+.globe-tip.show { display: block; }
+.globe-tip b { display: block; color: var(--blue); font-size: 0.88rem; }
+.globe-stats {
+  position: absolute; z-index: 5; left: 24px; top: 24px;
+  display: grid; grid-template-columns: repeat(2, auto); gap: 10px;
+}
+.globe-stats div {
+  min-width: 110px; padding: 12px 16px; border-radius: 14px;
+  background: rgba(5,11,46,0.55); border: 1px solid rgba(138,153,255,0.22); backdrop-filter: blur(10px);
+}
+.globe-stats strong { display: block; font-size: 1.6rem; line-height: 1.1; color: #fff; }
+.globe-stats span { font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue-light); }
+.globe-pause {
+  position: absolute; z-index: 5; right: 24px; bottom: 20px;
+  border: 1px solid rgba(138,153,255,0.35); background: rgba(5,11,46,0.55); color: #fff;
+  padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 0.72rem; letter-spacing: 0.08em;
+}
+.globe-player-card {
+  top: 24px; right: 24px; left: auto; bottom: auto; transform: none;
+  width: min(330px, calc(100% - 48px)); max-width: none;
+  background: rgba(5,11,46,0.92); border-color: rgba(138,153,255,0.4);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.45), 0 0 40px rgba(0,35,255,0.25);
+}
+.globe-card-mode { display: block; font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue-light); margin-bottom: 4px; }
+.globe-card-country { color: #fff !important; }
+a.globe-card-player { display: block; margin-top: 0; text-transform: none; letter-spacing: normal; font-size: inherit; font-weight: inherit; color: inherit; text-decoration: none; border-radius: 8px; padding: 9px 8px; margin: 0 -8px; transition: background .2s; }
+a.globe-card-player:hover { background: rgba(65,90,252,0.2); }
+.globe-card-list { max-height: 420px; }
+
+@media (max-width: 768px) {
+  .globe-stage { min-height: 520px; }
+  .talent-globe { height: 520px; }
+  .globe-stats { left: 12px; right: 12px; top: auto; bottom: 12px; gap: 6px; grid-template-columns: repeat(4, 1fr); }
+  .globe-stats div { min-width: 0; padding: 8px 6px; text-align: center; }
+  .globe-stats strong { font-size: 1.15rem; }
+  .globe-stats span { font-size: 0.56rem; }
+  .globe-player-card { top: auto; bottom: 12px; right: 12px; left: 12px; width: auto; }
+  .globe-card-list { max-height: 220px; }
+  .globe-pause { right: 12px; bottom: auto; top: 12px; }
+}
+
   </style>
 </head>
 
@@ -2719,767 +2818,8 @@ setTimeout(closeIntro, 5500);
 
   loadTranslations();
 </script>
-<script src="https://unpkg.com/globe.gl"></script>
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-
-  const globeElement = document.getElementById("talentGlobe");
-  const playerCard = document.getElementById("globePlayerCard");
-  const modeButtons = document.querySelectorAll(".globe-mode");
-
-  if (!globeElement || typeof Globe === "undefined") {
-    console.warn("BS Group globe could not initialise.");
-    return;
-  }
-
-
- /* =========================================================
-   BS GROUP PLAYER DATA
-   Grouped by current club country
-========================================================= */
-
-const players = [
-
-  /* =========================
-     GERMANY
-  ========================= */
-
-  {
-    name: "Castello Lukeba",
-    club: "RB Leipzig",
-    country: "Germany",
-    lat: 51.1657,
-    lng: 10.4515
-  },
-
-  {
-    name: "Jordy Makengo",
-    club: "SC Freiburg",
-    country: "Germany",
-    lat: 51.1657,
-    lng: 10.4515
-  },
-
-  {
-    name: "Waniss Taïbi",
-    club: "Hannover 96",
-    country: "Germany",
-    lat: 51.1657,
-    lng: 10.4515
-  },
-
-  /* =========================
-     FRANCE
-  ========================= */
-
-  {
-    name: "Timothy Weah",
-    club: "Olympique de Marseille",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Sékou Mara",
-    club: "RC Strasbourg",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
- 
-
-  {
-    name: "Gaoussou Traoré",
-    club: "LB Châteauroux",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Abdoulaye Niakaté",
-    club: "EA Guingamp B",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Oliver Mvouama",
-    club: "Stade de Reims B",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Felix Bienck",
-    club: "Olympique de Marseille B",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Pierre Ekwah",
-    club: "AS Saint-Étienne",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Lamine Sy",
-    club: "AJ Auxerre",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Ibrahima Baldé",
-    club: "Rodez AF",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Usman Simbakoli",
-    club: "Angers SCO",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Octave Joly",
-    club: "Rodez AF",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Teddy Bartouche-Selbonne",
-    club: "EA Guingamp",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Hermann Tebily",
-    club: "Rodez AF",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Kylian Kouakou",
-    club: "Valenciennes FC",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  {
-    name: "Dylan Vangi",
-    club: "Rodez AF",
-    country: "France",
-    lat: 46.2276,
-    lng: 2.2137
-  },
-
-  /* =========================
-     SAUDI ARABIA
-  ========================= */
-
-  {
-    name: "Mohamed Simakan",
-    club: "Al-Nassr FC",
-    country: "Saudi Arabia",
-    lat: 23.8859,
-    lng: 45.0792
-  },
-
-  {
-    name: "George Ilenikhena",
-    club: "Al-Ittihad Club",
-    country: "Saudi Arabia",
-    lat: 23.8859,
-    lng: 45.0792
-  },
-
-  /* =========================
-     ENGLAND
-  ========================= */
- {
-  name: "Nobel Mendy",
-  club: "Hull City",
-  country: "England",
-  lat: 53.7676,
-  lng: -0.3274
-},
-  
-  
-  {
-    name: "Loum Tchaouna",
-    club: "Coventry City FC",
-    country: "England",
-    lat: 52.3555,
-    lng: -1.1743
-  },
-
-  /* =========================
-     SPAIN
-  ========================= */
-
-
-  {
-    name: "Nicolas Pépé",
-    club: "Villarreal CF",
-    country: "Spain",
-    lat: 40.4637,
-    lng: -3.7492
-  },
-
-  {
-    name: "Nico Njalla",
-    club: "Antequera CF",
-    country: "Spain",
-    lat: 40.4637,
-    lng: -3.7492
-  },
-
-  {
-    name: "Mohammed Hamony",
-    club: "Girona FC B",
-    country: "Spain",
-    lat: 40.4637,
-    lng: -3.7492
-  },
-
-  {
-    name: "Laken Torres",
-    club: "Real Unión",
-    country: "Spain",
-    lat: 40.4637,
-    lng: -3.7492
-  },
-
-  /* =========================
-     PORTUGAL
-  ========================= */
-
-  {
-    name: "Gorby",
-    club: "SC Braga",
-    country: "Portugal",
-    lat: 39.3999,
-    lng: -8.2245
-  },
-
-  {
-    name: "Sikou Niakaté",
-    club: "SC Braga",
-    country: "Portugal",
-    lat: 39.3999,
-    lng: -8.2245
-  },
-
-  {
-    name: "Kelian Baruti",
-    club: "Estoril Praia U23",
-    country: "Portugal",
-    lat: 39.3999,
-    lng: -8.2245
-  },
-
-  /* =========================
-     SCOTLAND
-  ========================= */
-
-  {
-    name: "Djeidi Gassama",
-    club: "Rangers FC",
-    country: "Scotland",
-    lat: 56.4907,
-    lng: -4.2026
-  },
-  
-  {
-  name: "Idjessi Metsoko",
-  club: "Dundee United FC",
-  country: "Scotland",
-  lat: 56.4620,
-  lng: -2.9707
-},
-
-  /* =========================
-     SWITZERLAND
-  ========================= */
-
-  {
-    name: "Junior Kadile",
-    club: "Servette FC",
-    country: "Switzerland",
-    lat: 46.8182,
-    lng: 8.2275
-  },
-
-  {
-    name: "Malamine Efekele",
-    club: "FC St. Gallen",
-    country: "Switzerland",
-    lat: 46.8182,
-    lng: 8.2275
-  },
-
-  /* =========================
-     CZECH REPUBLIC
-  ========================= */
-
-  {
-    name: "Abdoulaye Sylla",
-    club: "SK Sigma Olomouc",
-    country: "Czech Republic",
-    lat: 49.8175,
-    lng: 15.4730
-  },
-
-  {
-    name: "Cheick Souaré",
-    club: "FC Viktoria Plzeň",
-    country: "Czech Republic",
-    lat: 49.8175,
-    lng: 15.4730
-  },
-
-  {
-    name: "Nassim Innocenti",
-    club: "FK Jablonec",
-    country: "Czech Republic",
-    lat: 49.8175,
-    lng: 15.4730
-  },
-
-  {
-    name: "Maximilien Boussou",
-    club: "FC Vysočina Jihlava",
-    country: "Czech Republic",
-    lat: 49.8175,
-    lng: 15.4730
-  },
-
-
-  /* =========================
-     NETHERLANDS
-  ========================= */
-
-  {
-    name: "Noam Emeran",
-    club: "FC Emmen",
-    country: "Netherlands",
-    lat: 52.1326,
-    lng: 5.2913
-  },
-
-  /* =========================
-     UNITED ARAB EMIRATES
-  ========================= */
-
-  {
-    name: "Brahima Diarra",
-    club: "Al Wahda FC",
-    country: "United Arab Emirates",
-    lat: 23.4241,
-    lng: 53.8478
-  },
-
-  /* =========================
-     LATVIA
-  ========================= */
-
-  {
-    name: "Amadou Traoré",
-    club: "FK Liepāja",
-    country: "Latvia",
-    lat: 56.8796,
-    lng: 24.6032
-  },
-
- /* =========================
-     AUSTRIA
-  ========================= */
-
-  {
-    name: "Kévin Boma",
-    club: "FC Red Bull Salzburg",
-    country: "Austria",
-    lat: 47.5162,
-    lng: 14.5501
-  },
-
-  {
-    name: "Serge-Philippe Raux-Yao",
-    club: "SK Rapid Wien",
-    country: "Austria",
-    lat: 47.5162,
-    lng: 14.5501
-  },
-
-  /* =========================
-     BOSNIA AND HERZEGOVINA
-  ========================= */
-
-  {
-    name: "Oumar Kamara",
-    club: "FK Bosna Mionica",
-    country: "Bosnia and Herzegovina",
-    lat: 43.9159,
-    lng: 17.6791
-  },
-
- /* =========================
-   CROATIA
-========================= */
-
-{
-  name: "Lionel Lukoki",
-  club: "HNK Zadar",
-  country: "Croatia",
-  lat: 45.1000,
-  lng: 15.2000
-},
-
-{
-  name: "Khalil Fayad",
-  club: "HNK Hajduk Split",
-  country: "Croatia",
-  lat: 45.1000,
-  lng: 15.2000
-}
-
-  
-  ];
-
-/* =========================================================
-   GROUP PLAYERS BY CURRENT CLUB COUNTRY
-========================================================= */
-
-function groupByCountry(playerList) {
-
-  const grouped = {};
-
-  playerList.forEach(player => {
-
-    if (!grouped[player.country]) {
-
-      grouped[player.country] = {
-        country: player.country,
-        lat: player.lat,
-        lng: player.lng,
-        players: []
-      };
-
-    }
-
-    grouped[player.country].players.push(player);
-
-  });
-
-  return Object.values(grouped);
-
-}
-
-
-/* =========================================================
-   CREATE GLOBE
-========================================================= */
-
-const world = Globe()(globeElement)
-
-  .backgroundColor("rgba(0,0,0,0)")
-
-  .globeImageUrl(
-    "https://unpkg.com/three-globe/example/img/earth-dark.jpg"
-  )
-
-  .bumpImageUrl(
-    "https://unpkg.com/three-globe/example/img/earth-topology.png"
-  )
-
-  .atmosphereColor("#415AFC");
- 
-
-
-/* =========================================================
-   LARGE CLICKABLE HTML MARKERS
-========================================================= */
-
-function markerElement(location) {
-
-  const wrapper = document.createElement("div");
-
-  wrapper.className = "bs-globe-marker";
-
-  wrapper.style.pointerEvents = "auto";
-  wrapper.style.cursor = "pointer";
-  wrapper.style.touchAction = "manipulation";
-
-  wrapper.innerHTML = `
-    <div class="bs-marker-pulse"></div>
-
-    <div class="bs-marker-core">
-      ${location.players.length}
-    </div>
-  `;
-
-  wrapper.title =
-    `${location.country} — ${location.players.length} player${location.players.length !== 1 ? "s" : ""}`;
-
-
-  /* HOVER */
-
-  wrapper.addEventListener("mouseenter", () => {
-
-    pauseRotation();
-    showPlayerCard(location);
-
-  });
-
-
-  /* CLICK / TOUCH */
-
-  wrapper.addEventListener("pointerdown", event => {
-
-    event.preventDefault();
-    event.stopPropagation();
-
-    pauseRotation();
-    showPlayerCard(location);
-
-  });
-
-
-  wrapper.addEventListener("click", event => {
-
-    event.preventDefault();
-    event.stopPropagation();
-
-    pauseRotation();
-    showPlayerCard(location);
-
-  });
-
-
-  return wrapper;
-
-}
-
-
-/* =========================================================
-   PLAYER CARD
-========================================================= */
-
-function showPlayerCard(location) {
-
-  if (!playerCard) return;
-
-  const playerList = location.players
-    .map(player => `
-      <div class="globe-card-player">
-        <strong>${player.name}</strong>
-        <span>${player.club || "Club not listed"}</span>
-      </div>
-    `)
-    .join("");
-
-  playerCard.innerHTML = `
-
-    <button
-      type="button"
-      class="globe-card-close"
-      aria-label="Close player list"
-    >
-      ×
-    </button>
-
-    <strong class="globe-card-country">
-      ${location.country}
-    </strong>
-
-    <span class="globe-card-count">
-      ${location.players.length}
-      ${location.players.length === 1 ? "Player" : "Players"}
-    </span>
-
-    <div class="globe-card-list">
-      ${playerList}
-    </div>
-
-  `;
-
-  playerCard.hidden = false;
-
-  playerCard.style.left = "50%";
-  playerCard.style.top = "50%";
-  playerCard.style.transform = "translate(-50%, -50%)";
-
-  const closeButton =
-    playerCard.querySelector(".globe-card-close");
-
-  if (closeButton) {
-
-    closeButton.addEventListener("click", () => {
-
-      playerCard.hidden = true;
-
-      scheduleRotationResume();
-
-    });
-
-  }
-
-}
-
-
-/* =========================================================
-   ROTATION CONTROL
-========================================================= */
-
-let resumeTimer = null;
-
-const controls = world.controls();
-
-controls.autoRotate = true;
-controls.autoRotateSpeed = 0.35;
-controls.enableZoom = true;
-
-
-function pauseRotation() {
-
-  clearTimeout(resumeTimer);
-
-  controls.autoRotate = false;
-
-}
-
-
-function scheduleRotationResume() {
-
-  clearTimeout(resumeTimer);
-
-  resumeTimer = setTimeout(() => {
-
-    if (!playerCard || playerCard.hidden) {
-
-      controls.autoRotate = true;
-
-    }
-
-  }, 1800);
-
-}
-
-
-globeElement.addEventListener(
-  "mouseenter",
-  pauseRotation
-);
-
-
-globeElement.addEventListener(
-  "mouseleave",
-  () => {
-
-    if (!playerCard || playerCard.hidden) {
-
-      scheduleRotationResume();
-
-    }
-
-  }
-);
-
-
-/* =========================================================
-   DRAW CLUB LOCATION DATA
-========================================================= */
-
-function displayLocations(data) {
-
-  world
-
-    .htmlElementsData(data)
-
-    .htmlLat(location => location.lat)
-
-    .htmlLng(location => location.lng)
-
-    .htmlAltitude(0.035)
-
-    .htmlElement(markerElement);
-
-}
-
-
-/* =========================================================
-   INITIAL CAMERA
-========================================================= */
-
-world.pointOfView(
-  {
-    lat: 30,
-    lng: 10,
-    altitude: 2.18
-  },
-  1200
-);
-
-
-/* =========================================================
-   RESPONSIVE SIZE
-========================================================= */
-
-function resizeGlobe() {
-
-  const width =
-    globeElement.clientWidth;
-
-  const height =
-    globeElement.clientHeight;
-
-  world.width(width);
-  world.height(height);
-
-}
-
-
-resizeGlobe();
-
-
-window.addEventListener(
-  "resize",
-  resizeGlobe
-);
-
-
-/* =========================================================
-   INITIAL CLUB LOCATION DATA
-========================================================= */
-
-const clubLocations =
-  groupByCountry(players);
-
-displayLocations(clubLocations);
-
-});
-</script>
+<script src="js/country-points.js"></script>
+<script src="js/live-talent.js"></script>
 
   <!-- NOBEL MENDY VIDEO MODAL -->
 <div id="nobel-mendy-video" class="player-video-modal">
